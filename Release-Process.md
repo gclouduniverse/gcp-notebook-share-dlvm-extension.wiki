@@ -1,0 +1,27 @@
+This page describes all the steps that should be executed by the release cop in order to release a new version of the extension.
+
+_Each release should be conducted only by the member who have required permissions. If you want to be added to the release rotation, please open a bug._
+
+# Release Process
+
+Let's assume for the rest of the document that one releasing version 1.2.3 (X.Y.Z). 
+
+## Pre release
+
+Before conducting the release:
+
+1. Create a branch 1.2.3
+1. Run all the tests
+1. If (and only if) all the tests are passing, tag the commit with the tag v1.2.3
+1. Push the tags
+
+## Release
+
+1. TODO update jupyterlab extensions
+1. TODO release pypi package
+1. TODO Write announcement
+
+## Post Release
+
+1. Update all the source code at master (where required) to the new version (in our example: 1.3.0)
+1. Push changes
