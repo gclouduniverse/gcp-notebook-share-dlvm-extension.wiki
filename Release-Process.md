@@ -18,7 +18,32 @@ Before conducting the release:
 ## Release
 
 1. TODO update jupyterlab extensions
-1. TODO release pypi package
+1. Release PyPI package
+
+* You need to create an account on the [PyPI](https://pypi.org/) website and specify its details in the ~/.pypirc file:
+
+```
+[distutils]
+index-servers = pypi
+
+[pypi]
+repository = https://upload.pypi.org/legacy/
+username = <username>
+password = <password>
+```
+
+* Install twine:
+
+`$ pip install twine`
+
+* Create some distributions in the normal way:
+
+`$ python setup.py sdist bdist_wheel`
+
+* Upload to PyPI:
+
+`$ twine upload dist/*`
+
 1. TODO Write announcement
 
 ## Post Release
