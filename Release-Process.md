@@ -12,19 +12,22 @@ Before conducting the release:
 
 1. Create a branch 1.2.3
 
-   Example:
-
 ```
 $ git branch 1.2.3
 $ git checkout -b 1.2.3
-$ git tag -f v1.2.3.0
-$ git push --tags
-$ git push origin 1.2.3 
 ```
 
 2. Run all the tests
 3. If (and only if) all the tests are passing, tag the commit with the tag v1.2.3
+
+```
+$ git tag -f v1.2.3
+```
 4. Push the tags
+```
+$ git push --tags
+$ git push origin 1.2.3 
+```
 
 ## Release
 
