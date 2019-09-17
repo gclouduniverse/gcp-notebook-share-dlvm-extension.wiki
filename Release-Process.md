@@ -6,13 +6,13 @@ _Each release should be conducted only by the member who have required permissio
 
 Let's assume for the rest of the document that one releasing version 1.2.3 (X.Y.Z). 
 
-## Pre release
+## Pre-release
 
 Before conducting the release:
 
 1. Create a branch 1.2.3
 
-Example:
+   Example:
 
 ```
 $ git branch 1.2.3
