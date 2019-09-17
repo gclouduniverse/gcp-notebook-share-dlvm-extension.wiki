@@ -11,14 +11,25 @@ Let's assume for the rest of the document that one releasing version 1.2.3 (X.Y.
 Before conducting the release:
 
 1. Create a branch 1.2.3
-1. Run all the tests
-1. If (and only if) all the tests are passing, tag the commit with the tag v1.2.3
-1. Push the tags
+
+Example:
+
+```
+$ git branch 1.2.3
+$ git checkout -b 1.2.3
+$ git tag -f v1.2.3.0
+$ git push --tags
+$ git push origin 1.2.3 
+```
+
+2. Run all the tests
+3. If (and only if) all the tests are passing, tag the commit with the tag v1.2.3
+4. Push the tags
 
 ## Release
 
 1. TODO update jupyterlab extensions
-1. Release PyPI package
+2. Release PyPI package
 
 * You need to create an account on the [PyPI](https://pypi.org/) website and specify its details in the ~/.pypirc file:
 
@@ -44,7 +55,7 @@ password = <password>
 
 `$ twine upload dist/*`
 
-1. TODO Write announcement
+3. TODO Write announcement
 
 ## Post Release
 
