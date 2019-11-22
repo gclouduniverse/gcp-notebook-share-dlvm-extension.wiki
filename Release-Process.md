@@ -48,7 +48,7 @@ password = <password>
 
 * Install twine:
 
-`$ pip install twine`
+```$ pip install twine```
 
 * Create some distributions in the normal way:
 
