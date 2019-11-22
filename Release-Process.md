@@ -58,7 +58,21 @@ password = <password>
 
 `$ twine upload dist/*`
 
-3. TODO Write announcement
+3.Release npm package
+
+* You need to create an account on the [npmjs](https://www.npmjs.com/) website and log in:
+
+`npm login`
+
+* Install package:
+
+`npm install`
+
+* Publish package:
+
+`npm publish`
+
+4. TODO Write announcement
 
 ## Post Release
 
