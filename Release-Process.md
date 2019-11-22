@@ -64,7 +64,7 @@ $ python setup.py sdist bdist_wheel
 $ twine upload dist/*
 ```
 
-3.Release npm package
+3. Release npm package
 
 * You need to create an account on the [npmjs](https://www.npmjs.com/) website and log in:
 
