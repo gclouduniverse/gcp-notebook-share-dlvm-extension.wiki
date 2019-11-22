@@ -48,29 +48,41 @@ password = <password>
 
 * Install twine:
 
-```$ pip install twine```
+```
+$ pip install twine
+```
 
 * Create some distributions in the normal way:
 
-`$ python setup.py sdist bdist_wheel`
+```
+$ python setup.py sdist bdist_wheel
+```
 
 * Upload to PyPI:
 
-`$ twine upload dist/*`
+```
+$ twine upload dist/*
+```
 
 3.Release npm package
 
 * You need to create an account on the [npmjs](https://www.npmjs.com/) website and log in:
 
-`npm login`
+```
+npm login
+```
 
 * Install package:
 
-`npm install`
+```
+npm install
+```
 
 * Publish package:
 
-`npm publish`
+```
+npm publish
+```
 
 4. TODO Write announcement
 
